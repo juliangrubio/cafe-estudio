@@ -15,9 +15,9 @@ export const CHURCH = {
     { day: 'Domingos', time: '19:00', what: 'Reunión general' },
     { day: 'Martes', time: '19:45', what: 'Café Estudio presencial' },
   ],
-  instagram: '',
+  instagram: 'instagram.com/brazos',
   email: 'hola@brazos.org',
-  phone: '',
+  phone: '3425342342',
   // Nombre de quienes reciben el buzón privado.
   inboxTargets: ['Pastor', 'Líder de Café Estudio', 'Consejería'],
 };
