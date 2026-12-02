@@ -1,0 +1,111 @@
+/*
+  Concepto: la mesa de un café.
+  Todo se apoya sobre una superficie cálida. Las tarjetas tienen forma de guijarro (una esquina casi recta),
+  el progreso se mide en granos de café y la taza 3D es la protagonista del inicio.
+  Paleta: lino (fondo), espresso (tarjetas oscuras), musgo (acciones), ámbar (racha y brasa).
+*/
+:root {
+  /* Color · claro */
+  --bg: #e9e3d1;
+  --surface: #f4f0e3;
+  --surface-2: #ddd5be;
+  --ink: #271b14;
+  --ink-2: #64544a;
+  --line: rgb(39 27 20 / 0.16);
+  --moss: #4d6238;
+  --on-moss: #f3f0df;
+  --amber: #d4861a;
+  --amber-hi: #f2a93c;
+  --on-amber: #271b14;
+  --berry: #a5392b;
+  --on-berry: #fff6ee;
+  --tile: #2b1d15;
+  --tile-2: #3a281d;
+  --on-tile: #efe5d2;
+  --on-tile-2: rgb(239 229 210 / 0.7);
+  --tile-line: rgb(239 229 210 / 0.22);
+  --shadow: 0 1px 0 rgb(39 27 20 / 0.05), 0 18px 36px -22px rgb(39 27 20 / 0.45);
+
+  /* Granos */
+  --bean-roast: #4f3019;
+  --bean-roast-line: #26150a;
+  --bean-light: #a97b44;
+  --bean-light-line: #6c4720;
+  --bean-green: #94a265;
+  --bean-green-line: #5d6a36;
+
+  /* Tipografía */
+  --font-display: 'Young Serif', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Figtree Variable', 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-read: 'Newsreader Variable', 'Newsreader', Georgia, serif;
+  --font-mono: 'Spline Sans Mono Variable', 'Spline Sans Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* Forma */
+  --pebble: 30px 30px 30px 10px;
+  --pebble-flip: 30px 10px 30px 30px;
+  --radius-s: 14px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Medidas */
+  --header-h: 60px;
+  --dock-h: 72px;
+  --gutter-l: max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
+  --maxw: 1180px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #15100c;
+    --surface: #211812;
+    --surface-2: #2d2119;
+    --ink: #f0e7d5;
+    --ink-2: #ac9c89;
+    --line: rgb(240 231 213 / 0.16);
+    --moss: #a9be7e;
+    --on-moss: #16200c;
+    --amber: #f2a93c;
+    --on-amber: #271b14;
+    --berry: #e2796a;
+    --on-berry: #230d09;
+    --tile: #2d2018;
+    --tile-2: #3b2a1f;
+    --shadow: 0 1px 0 rgb(0 0 0 / 0.3), 0 20px 40px -22px rgb(0 0 0 / 0.8);
+    --bean-roast: #b86e2e;
+    --bean-roast-line: #5a300f;
+    --bean-light: #e3c18a;
+    --bean-light-line: #9a7439;
+    --bean-green: #7c8c4f;
+    --bean-green-line: #46531f;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #15100c;
+  --surface: #211812;
+  --surface-2: #2d2119;
+  --ink: #f0e7d5;
+  --ink-2: #ac9c89;
+  --line: rgb(240 231 213 / 0.16);
+  --moss: #a9be7e;
+  --on-moss: #16200c;
+  --amber: #f2a93c;
+  --on-amber: #271b14;
+  --berry: #e2796a;
+  --on-berry: #230d09;
+  --tile: #2d2018;
+  --tile-2: #3b2a1f;
+  --shadow: 0 1px 0 rgb(0 0 0 / 0.3), 0 20px 40px -22px rgb(0 0 0 / 0.8);
+  --bean-roast: #b86e2e;
+  --bean-roast-line: #5a300f;
+  --bean-light: #e3c18a;
+  --bean-light-line: #9a7439;
+  --bean-green: #7c8c4f;
+  --bean-green-line: #46531f;
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
