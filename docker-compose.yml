@@ -1,0 +1,14 @@
+services:
+  cafe-estudio:
+    build:
+      context: .
+      args:
+        VITE_SPLINE_SCENE_URL: ${VITE_SPLINE_SCENE_URL:-}
+    image: cafe-estudio:latest
+    container_name: cafe-estudio
+    restart: unless-stopped
+    ports:
+      # Puertos ya usados en este equipo: 3000, 3001, 3002, 3005, 5050, 5432, 8080
+      # Por defecto solo local (como los demás contenedores).
+      # Para verlo desde la red local: BIND_ADDRESS=0.0.0.0
+      - "${BIND_ADDRESS:-127.0.0.1}:${HOST_PORT:-8090}:80"
